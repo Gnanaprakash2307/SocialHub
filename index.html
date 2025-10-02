@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Social Hub – Business & Premium Hotel in T. Nagar, Chennai</title>
+  <meta name="description" content="The Social Hub is a premium business hotel in T. Nagar, Chennai. Modern rooms, fast Wi‑Fi, breakfast, and meeting rooms. Book your stay today." />
+
+  <style>
+    :root{
+      /* Colors: 1 primary + 2-3 neutrals + 1 accent (max 5 total) */
+      --color-primary: #0a1f38;   /* Deeper Dark Blue */
+      --color-accent:  #d4af37;   /* Rich Gold */
+      --color-white:   #ffffff;   /* White */
+      --color-muted:   #f8f9fb;   /* Lighter Gray Neutral */
+      --color-text:    #1e293b;   /* Refined dark neutral for body text */
+      --color-text-muted: #64748b; /* Muted text color */
+
+      --radius: 16px;
+      --radius-sm: 10px;
+      --shadow-xs: 0 1px 3px rgba(10, 31, 56, 0.06);
+      --shadow-sm: 0 4px 12px rgba(10, 31, 56, 0.08);
+      --shadow-md: 0 8px 24px rgba(10, 31, 56, 0.12);
+      --shadow-lg: 0 16px 40px rgba(10, 31, 56, 0.16);
+      --shadow-xl: 0 24px 56px rgba(10, 31, 56, 0.20);
+      --container: 1200px;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* Base reset and typography */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    html, body { margin: 0; padding: 0; }
+    body{
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--color-text);
+      background: var(--color-white);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    /* Enhanced typography with better hierarchy */
+    h1, h2, h3, h4{
+      font-family: "Georgia", "Times New Roman", Times, serif;
+      color: var(--color-primary);
+      line-height: 1.2;
+      margin: 0;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 1rem; }
+    h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); margin-bottom: 0.75rem; }
+    h3 { font-size: clamp(1.25rem, 2.5vw, 1.5rem); margin-bottom: 0.5rem; }
+    p { margin: 0 0 1rem 0; line-height: 1.7; }
+    img{ display: block; max-width: 100%; height: auto; }
+
+    /* Enhanced utilities */
+    .container{ 
+      width: min(100%, calc(var(--container) + 3rem)); 
+      padding: 0 1.5rem; 
+      margin: 0 auto; 
+    }
+    .section{ padding: 80px 0; }
+    .muted{ color: var(--color-text-muted); }
+    .grid{ display: grid; gap: 1.5rem; }
+    
+    /* Refined button styles with better states */
+    .btn{
+      display: inline-flex; 
+      align-items: center; 
+      justify-content: center;
+      padding: 0.875rem 1.75rem; 
+      border-radius: 999px; 
+      border: 2px solid transparent;
+      font-weight: 600; 
+      font-size: 0.9375rem;
+      letter-spacing: 0.01em; 
+      text-decoration: none; 
+      cursor: pointer;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+    .btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255,255,255,0.2), transparent);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .btn:hover::before { opacity: 1; }
+    .btn:focus-visible{ 
+      outline: 3px solid var(--color-accent); 
+      outline-offset: 3px; 
+    }
+    .btn-primary{
+      background: var(--color-accent); 
+      color: var(--color-primary);
+      box-shadow: var(--shadow-sm);
+      border-color: var(--color-accent);
+    }
+    .btn-primary:hover{ 
+      transform: translateY(-2px); 
+      box-shadow: var(--shadow-md); 
+      background: #e0bb47;
+    }
+    .btn-primary:active {
+      transform: translateY(0);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-outline{
+      background: rgba(255,255,255,0.08);
+      color: var(--color-white);
+      border-color: rgba(255,255,255,0.3);
+      backdrop-filter: blur(8px);
+    }
+    .btn-outline:hover{ 
+      background: rgba(255,255,255,0.16); 
+      border-color: rgba(255,255,255,0.5); 
+      transform: translateY(-1px);
+    }
+
+    /* Enhanced header with better backdrop and spacing */
+    .skip-link {
+      position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden;
+    }
+    .skip-link:focus {
+      position: fixed; left: 1.5rem; top: 1.5rem; width: auto; height: auto; padding: 0.625rem 1rem;
+      background: var(--color-accent); color: var(--color-primary); border-radius: var(--radius-sm); z-index: 1000;
+      font-weight: 600; box-shadow: var(--shadow-lg);
+    }
+    header{
+      position: sticky; 
+      top: 0; 
+      z-index: 50;
+      background: rgba(10, 31, 56, 0.92);
+      backdrop-filter: saturate(180%) blur(16px);
+      color: var(--color-white);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      box-shadow: var(--shadow-sm);
+    }
+    .nav{
+      display: flex; 
+      align-items: center; 
+      justify-content: space-between;
+      padding: 1rem 0;
+      gap: 1rem;
+    }
+    .brand{
+      display: flex; 
+      align-items: center; 
+      gap: 0.875rem; 
+      color: var(--color-white); 
+      text-decoration: none;
+      transition: opacity 0.2s ease;
+    }
+    .brand:hover { opacity: 0.9; }
+    /* Enhanced brand mark with better depth */
+    .brand-mark{
+      width: 38px; 
+      height: 38px; 
+      border-radius: 10px; 
+      display: grid; 
+      place-items: center;
+      background: linear-gradient(145deg, #0d2844, #08182e);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      box-shadow: 
+        inset 0 1px 2px rgba(255,255,255,0.08),
+        0 2px 8px rgba(0,0,0,0.2);
+      font-weight: 800; 
+      font-size: 0.875rem;
+      color: var(--color-accent);
+    }
+    .brand-name{
+      font-weight: 600; 
+      letter-spacing: 0.01em; 
+      font-size: 0.9375rem;
+    }
+    .nav-links{
+      display: none; 
+      align-items: center; 
+      gap: 0.5rem;
+    }
+    /* Better nav link hover states */
+    .nav-links a{
+      color: rgba(255,255,255,0.85); 
+      text-decoration: none; 
+      font-weight: 600; 
+      font-size: 0.9375rem;
+      padding: 0.625rem 0.875rem; 
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+    .nav-links a:hover{ 
+      background: rgba(255,255,255,0.12); 
+      color: #fff; 
+    }
+    .nav-cta { display: none; gap: 0.75rem; align-items: center; }
+    /* Enhanced menu button */
+    .menu-btn{
+      appearance: none; 
+      background: rgba(255,255,255,0.08); 
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #fff; 
+      border-radius: var(--radius-sm); 
+      width: 44px; 
+      height: 44px; 
+      display: grid; 
+      place-items: center;
+      cursor: pointer; 
+      transition: var(--transition);
+    }
+    .menu-btn:hover{ 
+      background: rgba(255,255,255,0.14); 
+      border-color: rgba(255,255,255,0.35); 
+    }
+    .mobile-panel{
+      display: none; 
+      padding: 1rem 0 1.25rem; 
+      border-top: 1px solid rgba(255,255,255,0.1);
+      background: rgba(10, 31, 56, 0.95);
+    }
+    .mobile-panel a{ 
+      display: block; 
+      color: rgba(255,255,255,0.9); 
+      text-decoration: none; 
+      padding: 0.875rem 1rem; 
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      transition: var(--transition);
+    }
+    .mobile-panel a:hover{ 
+      background: rgba(255,255,255,0.1); 
+      color: #fff;
+    }
+    .mobile-panel .group{ display: grid; gap: 0.5rem; padding-top: 0.5rem; }
+
+    /* Enhanced hero with better overlay and composition */
+    .hero{
+      position: relative; 
+      background: var(--color-primary); 
+      color: #fff;
+      min-height: 75svh; 
+      display: grid; 
+      place-items: center; 
+      overflow: clip;
+    }
+    .hero::before{
+      content: ""; 
+      position: absolute; 
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 50% at 50% 0%, rgba(212,175,55,0.18), transparent 65%),
+        linear-gradient(to bottom, rgba(0,0,0,0.25), rgba(0,0,0,0.65));
+      z-index: 1;
+    }
+    .hero-media{
+      position: absolute; 
+      inset: 0; 
+      z-index: 0; 
+      overflow: hidden;
+    }
+    .hero-media img{
+      width: 100%; 
+      height: 100%; 
+      object-fit: cover; 
+      border-radius: 0;
+      filter: saturate(108%) contrast(103%);
+    }
+    .hero-inner{ 
+      position: relative; 
+      z-index: 2; 
+      padding: 80px 0 60px; 
+      max-width: 52rem;
+    }
+    /* Enhanced tagline with better styling */
+    .tagline{
+      display: inline-flex; 
+      align-items: center; 
+      gap: 0.625rem;
+      background: rgba(255,255,255,0.14); 
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 0.5rem 0.875rem; 
+      border-radius: 999px; 
+      font-weight: 600; 
+      margin-bottom: 1.25rem; 
+      font-size: 0.875rem;
+      backdrop-filter: blur(8px);
+      box-shadow: var(--shadow-sm);
+    }
+    .hero h1{ 
+      color: #fff; 
+      margin-bottom: 1rem; 
+      text-wrap: balance; 
+      text-shadow: 0 2px 12px rgba(0,0,0,0.3);
+    }
+    .hero p{ 
+      color: rgba(255,255,255,0.94); 
+      max-width: 62ch; 
+      margin-bottom: 1.75rem; 
+      font-size: 1.0625rem;
+      line-height: 1.7;
+    }
+    .hero-actions{ display: flex; gap: 0.875rem; flex-wrap: wrap; }
+
+    /* Enhanced quick facts cards */
+    .facts{
+      display: grid; 
+      grid-template-columns: repeat(2, 1fr); 
+      gap: 0.875rem; 
+      margin-top: 2rem;
+    }
+    .fact{
+      background: rgba(255,255,255,0.1); 
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #fff; 
+      border-radius: 14px; 
+      padding: 1rem 1.125rem;
+      backdrop-filter: blur(12px);
+      transition: var(--transition);
+      box-shadow: var(--shadow-xs);
+    }
+    .fact:hover {
+      background: rgba(255,255,255,0.14);
+      border-color: rgba(255,255,255,0.3);
+      transform: translateY(-2px);
+    }
+    .fact strong{ 
+      color: var(--color-accent); 
+      display: block; 
+      font-size: 1rem; 
+      margin-bottom: 0.125rem;
+    }
+
+    /* Better section headers with improved spacing */
+    .section-header{ 
+      margin-bottom: 2.5rem; 
+      display: grid; 
+      gap: 0.625rem; 
+      text-align: left; 
+      max-width: 48rem;
+    }
+    .section-header p{ 
+      max-width: 65ch; 
+      font-size: 1.0625rem;
+      line-height: 1.7;
+    }
+
+    /* Enhanced room cards with premium styling */
+    .cards{ display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+    .card{
+      background: var(--color-white); 
+      border: 1px solid #e2e8f0; 
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm); 
+      overflow: hidden; 
+      display: grid; 
+      gap: 0;
+      transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .card:hover{ 
+      transform: translateY(-6px); 
+      box-shadow: var(--shadow-lg); 
+      border-color: #cbd5e1; 
+    }
+    .card-media{ 
+      aspect-ratio: 16 / 10; 
+      overflow: hidden; 
+      background: #f1f5f9;
+    }
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 0;
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .card:hover .card-media img {
+      transform: scale(1.05);
+    }
+    .card-body{ padding: 1.5rem; }
+    .card-body h3 {
+      color: var(--color-primary);
+      margin-bottom: 0.5rem;
+    }
+    .card-body p {
+      line-height: 1.65;
+      margin-bottom: 0.875rem;
+    }
+    /* Refined amenity tags */
+    .amenities{ display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+    .amenity{
+      font-size: 0.8125rem; 
+      padding: 0.375rem 0.75rem; 
+      border-radius: 999px; 
+      background: var(--color-muted); 
+      color: var(--color-primary); 
+      font-weight: 600;
+      border: 1px solid #e2e8f0;
+      transition: var(--transition);
+    }
+    .amenity:hover {
+      background: #e2e8f0;
+      border-color: #cbd5e1;
+    }
+    .card-footer{
+      display: flex; 
+      align-items: center; 
+      justify-content: space-between; 
+      padding: 1.25rem 1.5rem; 
+      gap: 1rem;
+      border-top: 1px solid #f1f5f9;
+      background: #fafbfc;
+    }
+    .price{ 
+      font-weight: 700; 
+      color: var(--color-primary); 
+      font-size: 1.125rem;
+    }
+
+    /* Enhanced feature cards */
+    .features{
+      display: grid; 
+      grid-template-columns: 1fr; 
+      gap: 1.25rem; 
+      margin-top: 1rem;
+    }
+    .feature{
+      background: var(--color-white); 
+      border: 1px solid #e2e8f0; 
+      border-radius: var(--radius);
+      padding: 1.75rem; 
+      box-shadow: var(--shadow-sm);
+      transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .feature:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: #cbd5e1;
+    }
+    .feature h3{ 
+      margin: 0 0 0.5rem 0; 
+      font-size: 1.25rem; 
+      color: var(--color-primary);
+    }
+    .feature p{ 
+      margin: 0; 
+      line-height: 1.65;
+    }
+
+    /* Enhanced gallery with better hover effects */
+    .gallery{
+      display: grid; 
+      grid-template-columns: 1fr 1fr; 
+      gap: 1rem;
+    }
+    .gallery figure{
+      margin: 0; 
+      position: relative; 
+      overflow: hidden; 
+      border-radius: var(--radius);
+      border: 1px solid #e2e8f0; 
+      box-shadow: var(--shadow-sm);
+      transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      background: #f1f5f9;
+    }
+    .gallery figure:hover{ 
+      transform: translateY(-4px); 
+      box-shadow: var(--shadow-md); 
+      border-color: #cbd5e1;
+    }
+    .gallery figure img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: calc(var(--radius) - 2px);
+      transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .gallery figure:hover img {
+      transform: scale(1.08);
+    }
+    .gallery figcaption{ 
+      position: absolute; 
+      left: 0.875rem; 
+      bottom: 0.875rem; 
+      background: rgba(10,31,56,0.85); 
+      color: #fff; 
+      padding: 0.4375rem 0.75rem; 
+      border-radius: var(--radius-sm); 
+      font-size: 0.8125rem; 
+      font-weight: 600;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    /* Enhanced contact section */
+    .contact-grid{
+      display: grid; 
+      grid-template-columns: 1fr; 
+      gap: 1.5rem;
+    }
+    .card-surface{
+      background: var(--color-white); 
+      border: 1px solid #e2e8f0; 
+      border-radius: var(--radius); 
+      box-shadow: var(--shadow-sm); 
+      padding: 1.75rem;
+      transition: box-shadow 0.3s ease;
+    }
+    .card-surface:hover {
+      box-shadow: var(--shadow-md);
+    }
+    .card-surface h3 {
+      margin-bottom: 1rem;
+      color: var(--color-primary);
+    }
+    .contact-list{ 
+      display: grid; 
+      gap: 0.875rem; 
+      margin: 0.75rem 0 1.5rem; 
+    }
+    .contact-list div {
+      line-height: 1.65;
+    }
+    .contact-list strong {
+      color: var(--color-primary);
+      font-weight: 600;
+    }
+    .contact-list a{ 
+      color: var(--color-accent); 
+      text-decoration: none; 
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+    .contact-list a:hover {
+      color: #e0bb47;
+      text-decoration: underline;
+    }
+    /* Enhanced form inputs */
+    label {
+      font-weight: 600;
+      color: var(--color-text);
+      font-size: 0.875rem;
+      letter-spacing: 0.01em;
+    }
+    .input{
+      width: 100%; 
+      padding: 0.875rem 1rem; 
+      border-radius: var(--radius-sm); 
+      border: 1.5px solid #e2e8f0; 
+      background: #fff;
+      font: inherit; 
+      transition: all 0.25s ease;
+      font-size: 0.9375rem;
+    }
+    .input:hover {
+      border-color: #cbd5e1;
+    }
+    .input:focus{ 
+      outline: none; 
+      border-color: var(--color-accent); 
+      box-shadow: 0 0 0 3px rgba(212,175,55,0.12); 
+    }
+    textarea.input{ 
+      resize: vertical; 
+      min-height: 140px; 
+      font-family: inherit;
+    }
+    .map{ 
+      border: 0; 
+      width: 100%; 
+      aspect-ratio: 16/11; 
+      border-radius: var(--radius); 
+      box-shadow: var(--shadow-sm); 
+      border: 1px solid #e2e8f0;
+    }
+
+    /* Enhanced footer */
+    footer{
+      background: var(--color-primary); 
+      color: rgba(255,255,255,0.9);
+      padding: 2rem 0; 
+      margin-top: 60px; 
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    footer .row { 
+      display: grid; 
+      gap: 1rem; 
+      align-items: center; 
+      justify-content: space-between; 
+      grid-template-columns: 1fr; 
+    }
+    footer a{ 
+      color: rgba(255,255,255,0.8); 
+      text-decoration: none; 
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+    footer a:hover{ 
+      color: var(--color-accent); 
+    }
+
+    /* Enhanced reveal animations */
+    .reveal{ 
+      opacity: 0; 
+      transform: translateY(24px); 
+      transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1), 
+                  transform 0.7s cubic-bezier(0.4, 0, 0.2, 1); 
+    }
+    .reveal.is-visible{ 
+      opacity: 1; 
+      transform: translateY(0); 
+    }
+    .reveal-stagger > *{ 
+      opacity: 0; 
+      transform: translateY(20px); 
+      transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), 
+                  transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); 
+    }
+    .reveal-stagger.is-visible > *{ 
+      opacity: 1; 
+      transform: translateY(0); 
+    }
+    .reveal-stagger.is-visible > *:nth-child(1){ transition-delay: 0.05s; }
+    .reveal-stagger.is-visible > *:nth-child(2){ transition-delay: 0.1s; }
+    .reveal-stagger.is-visible > *:nth-child(3){ transition-delay: 0.15s; }
+    .reveal-stagger.is-visible > *:nth-child(4){ transition-delay: 0.2s; }
+    .reveal-stagger.is-visible > *:nth-child(5){ transition-delay: 0.25s; }
+    .reveal-stagger.is-visible > *:nth-child(6){ transition-delay: 0.3s; }
+
+    /* Layout breakpoints */
+    @media (min-width: 768px){
+      .nav-links{ display: flex; }
+      .nav-cta{ display: flex; }
+      .menu-btn, .mobile-panel{ display: none; }
+      .facts{ grid-template-columns: repeat(4, 1fr); }
+      .cards{ grid-template-columns: repeat(2, 1fr); }
+      .features{ grid-template-columns: repeat(2, 1fr); }
+      .gallery{ grid-template-columns: repeat(3, 1fr); }
+      .contact-grid{ grid-template-columns: 1.1fr 0.9fr; }
+      footer .row{ grid-template-columns: 1fr auto; }
+      .section { padding: 100px 0; }
+      .container { padding: 0 2rem; }
+    }
+    @media (min-width: 1024px){
+      .cards{ grid-template-columns: repeat(4, 1fr); }
+      .features{ grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header>
+    <div class="container nav" role="navigation" aria-label="Primary">
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">SH</span>
+        <span class="brand-name">The Social Hub • T. Nagar, Chennai</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main">
+        <a href="#rooms">Rooms</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+        <a href="#contact" class="btn btn-primary">Book Now</a>
+      </div>
+
+      <button class="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" stroke="white" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-panel" hidden>
+      <div class="container">
+        <div class="group" role="menu" aria-label="Mobile">
+          <a href="#rooms" role="menuitem">Rooms</a>
+          <a href="#amenities" role="menuitem">Amenities</a>
+          <a href="#gallery" role="menuitem">Gallery</a>
+          <a href="#contact" role="menuitem">Contact</a>
+        </div>
+        <div class="group" style="grid-template-columns: 1fr 1fr; margin-top: 0.75rem;">
+          <a class="btn btn-outline" href="#contact">Contact Us</a>
+          <a class="btn btn-primary" href="#contact">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1974&auto=format&fit=crop" alt="" loading="eager" />
+      </div>
+      <div class="container hero-inner reveal">
+        <span class="tagline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 14.14L6.91 8.26L12 2Z" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Business & Premium Stays
+        </span>
+        <h1>Where Work Meets Comfort in the Heart of T. Nagar</h1>
+        <p class="muted">A modern, elegant hotel designed for discerning business and premium travelers. Enjoy spacious rooms, high‑speed Wi‑Fi, curated breakfasts, and flexible meeting spaces—minutes from Chennai’s premier shopping and business hubs.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Book Now</a>
+          <a href="#rooms" class="btn btn-outline">View Rooms</a>
+        </div>
+
+        <div class="facts">
+          <div class="fact"><strong>100 Mbps+</strong><br/>Fast Wi‑Fi</div>
+          <div class="fact"><strong>Complimentary</strong><br/>Breakfast</div>
+          <div class="fact"><strong>Meeting</strong><br/>Rooms & Halls</div>
+          <div class="fact"><strong>24×7</strong><br/>Front Desk</div>
+        </div>
+      </div>
+    </section>
+
+      
+    <section id="rooms" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Our Rooms</h2>
+          <p class="muted">Thoughtfully designed spaces with premium bedding, ample workspace, and refined finishes—ideal for short stays and extended trips alike.</p>
+        </div>
+
+        <div class="cards reveal-stagger">
+           
+          <article class="card" aria-labelledby="room1-title">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=2070&auto=format&fit=crop" alt="Deluxe room with king bed, warm lighting, and modern finishes" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <h3 id="room1-title">Deluxe King</h3>
+              <p class="muted">A cozy, well-appointed room featuring a plush king bed, ergonomic desk, and elegant bath.</p>
+              <div class="amenities">
+                <span class="amenity">King Bed</span>
+                <span class="amenity">Ergo Desk</span>
+                <span class="amenity">Rain Shower</span>
+                <span class="amenity">55” TV</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="price">₹6,500 / night</span>
+              <a class="btn btn-primary" href="#contact" aria-label="Book Deluxe King">Book Now</a>
+            </div>
+          </article>
+
+           
+          <article class="card" aria-labelledby="room2-title">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1551776235-dde6d4829808?q=80&w=2070&auto=format&fit=crop" alt="Executive suite living area with sofa and workspace" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <h3 id="room2-title">Executive Suite</h3>
+              <p class="muted">Spacious suite with a distinct lounge area—perfect for work calls and unwinding in style.</p>
+              <div class="amenities">
+                <span class="amenity">Separate Lounge</span>
+                <span class="amenity">Coffee Machine</span>
+                <span class="amenity">City View</span>
+                <span class="amenity">Premium Linens</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="price">₹9,800 / night</span>
+              <a class="btn btn-primary" href="#contact" aria-label="Book Executive Suite">Book Now</a>
+            </div>
+          </article>
+
+          
+          <article class="card" aria-labelledby="room3-title">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=2069&auto=format&fit=crop" alt="Premium twin room with two beds and bright interiors" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <h3 id="room3-title">Premium Twin</h3>
+              <p class="muted">Ideal for colleagues traveling together—two premium twin beds and a shared workspace.</p>
+              <div class="amenities">
+                <span class="amenity">Twin Beds</span>
+                <span class="amenity">Work Desk</span>
+                <span class="amenity">In‑Room Safe</span>
+                <span class="amenity">Mini‑Bar</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="price">₹7,200 / night</span>
+              <a class="btn btn-primary" href="#contact" aria-label="Book Premium Twin">Book Now</a>
+            </div>
+          </article>
+
+            
+          <article class="card" aria-labelledby="room4-title">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1620626022549-b7877fc9ab37?q=80&w=1974&auto=format&fit=crop" alt="Business room with large desk and king bed" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <h3 id="room4-title">Business King</h3>
+              <p class="muted">A refined space with extended desk, additional outlets, and blackout drapes for deep rest.</p>
+              <div class="amenities">
+                <span class="amenity">Extended Desk</span>
+                <span class="amenity">Blackout Drapes</span>
+                <span class="amenity">Soundproof</span>
+                <span class="amenity">High‑Speed Wi‑Fi</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="price">₹8,400 / night</span>
+              <a class="btn btn-primary" href="#contact" aria-label="Book Business King">Book Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+      
+    <section id="amenities" class="section" style="background: var(--color-muted);">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Amenities & Services</h2>
+          <p class="muted">All the essentials—delivered with care. Stay productive, energized, and ready for what’s next.</p>
+        </div>
+
+        <div class="features reveal-stagger">
+          <div class="feature">
+            <h3>High‑Speed Wi‑Fi</h3>
+            <p class="muted">Reliable, hotel‑wide Wi‑Fi with strong in‑room coverage for calls and streaming.</p>
+          </div>
+          <div class="feature">
+            <h3>Breakfast Included</h3>
+            <p class="muted">A curated mix of South Indian & continental favorites, every morning.</p>
+          </div>
+          <div class="feature">
+            <h3>Meeting Rooms</h3>
+            <p class="muted">Well‑equipped spaces with displays, whiteboards, and on‑request catering.</p>
+          </div>
+          <div class="feature">
+            <h3>24×7 Front Desk</h3>
+            <p class="muted">Round‑the‑clock assistance for check‑ins, transport, and local tips.</p>
+          </div>
+          <div class="feature">
+            <h3>Airport Transfers</h3>
+            <p class="muted">Pre‑booked pickups and drops for seamless travel days.</p>
+          </div>
+          <div class="feature">
+            <h3>Laundry Service</h3>
+            <p class="muted">Same‑day service available to keep you presentation‑ready.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+     
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Gallery</h2>
+          <p class="muted">A glimpse into our spaces—crafted for comfort, focus, and calm.</p>
+        </div>
+
+        <div class="gallery reveal-stagger" aria-label="Hotel gallery">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1551776235-bf9d6fd776ac?q=80&w=1974&auto=format&fit=crop" alt="Lobby seating with warm lighting" loading="lazy" />
+            <figcaption>Lobby</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?q=80&w=1974&auto=format&fit=crop" alt="Hotel façade at dusk" loading="lazy" />
+            <figcaption>Exterior</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1505692794403-34d4982f88aa?q=80&w=1974&auto=format&fit=crop" alt="Breakfast setup with pastries and fruits" loading="lazy" />
+            <figcaption>Breakfast</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1974&auto=format&fit=crop" alt="Minimal meeting room with screen and table" loading="lazy" />
+            <figcaption>Meeting Room</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556020685-ae41abfc9365?q=80&w=1974&auto=format&fit=crop" alt="Bathroom with rain shower and marble counter" loading="lazy" />
+            <figcaption>Bath</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521783988139-893ce20f2e56?q=80&w=1974&auto=format&fit=crop" alt="Cozy lounge area" loading="lazy" />
+            <figcaption>Lounge</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+     
+    <section id="contact" class="section" style="background: var(--color-muted);">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Contact & Location</h2>
+          <p class="muted">We’re located in T. Nagar, Chennai—close to business centers, shopping streets, and great food.</p>
+        </div>
+
+        <div class="contact-grid">
+           
+          <div class="card-surface reveal">
+            <h3>Get in Touch</h3>
+            <div class="contact-list">
+              <div><strong>Address:</strong><br/>The Social Hub, T. Nagar, Chennai, Tamil Nadu 600017</div>
+              <div><strong>Phone:</strong> <a href="tel:+914400000000" aria-label="Call The Social Hub">+91 44 0000 0000</a></div>
+              <div><strong>Email:</strong> <a href="mailto:stay@socialhubhotel.com">stay@socialhubhotel.com</a></div>
+            </div>
+
+            <form id="contact-form" novalidate>
+              <div class="grid" style="grid-template-columns: 1fr; gap: 0.7rem;">
+                <div>
+                  <label for="name" class="muted" style="display:block; margin-bottom:0.35rem;">Name</label>
+                  <input id="name" name="name" class="input" type="text" placeholder="Your full name" required />
+                </div>
+                <div>
+                  <label for="email" class="muted" style="display:block; margin-bottom:0.35rem;">Email</label>
+                  <input id="email" name="email" class="input" type="email" placeholder="you@example.com" required />
+                </div>
+                <div>
+                  <label for="message" class="muted" style="display:block; margin-bottom:0.35rem;">Message</label>
+                  <textarea id="message" name="message" class="input" placeholder="Tell us about your stay dates, room preference, or questions" required></textarea>
+                </div>
+                <div style="display:flex; gap:0.6rem; align-items:center; justify-content:flex-start;">
+                  <button type="submit" class="btn btn-primary">Send Message</button>
+                  <a href="#rooms" class="btn" style="border:1px solid #dde3eb; color: var(--color-primary);">Explore Rooms</a>
+                </div>
+              </div>
+            </form>
+          </div>
+
+        
+          <div class="reveal">
+            <iframe
+              class="map"
+              title="The Social Hub, T. Nagar, Chennai on Google Maps"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=T.%20Nagar%2C%20Chennai%20600017&output=embed">
+            </iframe>
+
+            <div class="card-surface" style="margin-top: 0.9rem;">
+              <h3>Check‑in & Policies</h3>
+              <p class="muted" style="margin: 0.2rem 0 0 0;">Check‑in: 2:00 PM · Check‑out: 12:00 PM · No smoking · Early check‑in upon availability.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+   
+  <footer role="contentinfo">
+    <div class="container row">
+      <div>&copy; <span id="year"></span> The Social Hub. All rights reserved.</div>
+      <div style="display:flex; gap:0.75rem;">
+        <a href="#home">Home</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  
+  <div id="toast" style="position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%) translateY(20px); opacity: 0; transition: all 0.35s ease; z-index: 60;">
+    <div style="background: var(--color-primary); color: white; border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 0.7rem 0.9rem; box-shadow: var(--shadow-lg); display:flex; gap:0.6rem; align-items:center;">
+      <span style="display:inline-block; width:10px; height:10px; border-radius:999px; background: var(--color-accent);"></span>
+      <span>Thanks! We’ve received your message and will respond shortly.</span>
+    </div>
+  </div>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.querySelector('.menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn?.addEventListener('click', () => {
+      const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', String(!expanded));
+      if (expanded) {
+        mobileMenu.setAttribute('hidden', '');
+        mobileMenu.style.display = 'none';
+      } else {
+        mobileMenu.removeAttribute('hidden');
+        mobileMenu.style.display = 'block';
+      }
+    });
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const id = a.getAttribute('href');
+        if (!id || id === '#') return;
+        const target = document.querySelector(id);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // Close mobile panel on navigation
+          if (mobileMenu && getComputedStyle(mobileMenu).display !== 'none') {
+            menuBtn?.click();
+          }
+        }
+      });
+    });
+
+    // Reveal on scroll
+    const revealEls = document.querySelectorAll('.reveal, .reveal-stagger');
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => io.observe(el));
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Contact form (mock)
+    const form = document.getElementById('contact-form');
+    const toast = document.getElementById('toast');
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      // Simple validation
+      const name = document.getElementById('name');
+      const email = document.getElementById('email');
+      const message = document.getElementById('message');
+      if (!name.value || !email.value || !message.value) {
+        alert('Please fill in all fields.');
+        return;
+      }
+      // Mock success toast
+      toast.style.transform = 'translateX(-50%) translateY(0)';
+      toast.style.opacity = '1';
+      setTimeout(() => {
+        toast.style.transform = 'translateX(-50%) translateY(20px)';
+        toast.style.opacity = '0';
+      }, 2600);
+      form.reset();
+    });
+  </script>
+</body>
+</html>
